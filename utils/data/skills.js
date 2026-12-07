@@ -9,6 +9,12 @@ export const skillsData = [
   'Django',
   'MySQL',
   'Git',
+  'Tensorflow',
+  'Numpy',
+  'pyTorch',
+  ' Microsoft Office'
+  'ML'
+  'AI'
 ]
 
 // Choose your skills from below. Make sure it's in the same format and spelled correctly.
