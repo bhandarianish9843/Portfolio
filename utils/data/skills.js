@@ -13,8 +13,6 @@ export const skillsData = [
   'Numpy',
   'pyTorch',
   'Microsoft Office',
-  'ML',
-  'AI',
 ]
 
 // Choose your skills from below. Make sure it's in the same format and spelled correctly.
